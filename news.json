@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-27T05:36+00:00",
+  "updated_at": "2026-12-27T13:05+00:00",
   "articles": [
+    {
+      "title": "농림축산식품부, 청주 및 충주 방역지역 내 예찰 검사 과정에서 구제역이 추가 확인되어 방역관리 강화 - 한경일보",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5waTlBXzNFeUFuMjRCMlZhRjFSbGpOSGZqbHhKU2pzVzlBSWZudGg4RWNaTE8xWmo4bTlDQ3hHX2xDNFBxaEx1MF9uQWs0WW83dmRKUDM3TjBYeHpKWThZc1Bqb1RWblU?oc=5",
+      "publisher": "한경일보",
+      "published": "2026-12-27T08:40:37+00:00",
+      "region": "충청북도",
+      "category": "disease"
+    },
+    {
+      "title": "북 청주·충주 농장 5곳서 구제역 추가 발생…151마리 양성 - 뉴스코리아",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5DYmVVT09qNGlaQ2xiWkg2dzVGQlNSbkJDcWtmN0ZJWmdrc0dra1d4QWpNVEIyamVldlFmVlJXUkRacFNqcmNvT2VNVmR5LUtiUzBaTXlNUERKZy1nRDE0cFJWSUI5RVY1dG1nVkl3?oc=5",
+      "publisher": "뉴스코리아",
+      "published": "2026-12-27T05:58:35+00:00",
+      "region": "대전광역시",
+      "category": "disease"
+    },
     {
       "title": "충북 청주시, 충주 방역대 내 농가서 구제역 추가 발생 - 청주일보",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5TWVFUOUxNc1ppRS03d0thM1VWSEJxbHo0UVRiM2NyV0ZZd0pucEZvTlN0U1BhWnlIUWNyNjhneDg1NEZxd0RONmFxTU5IWFFDbEJRZlYtelAzaWFJSWJEbVZ2MzQ3NHRScGs0?oc=5",
@@ -42,14 +58,6 @@
       "category": "disease"
     },
     {
-      "title": "청주·충주서 구제역 추가 발생…양성 151두, 올해 32건으로 늘어 - 공감신문",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE51WFhlNlk1WHk5aU4zaWtSR0tKTWFOU0hrV1lDcGdod1FyeEdMVWo3RW1pbFhSUGJJUWlxb2ZvVm05Smg4QTBxbHYzLXJ6US05NFQ2ckVWUWlNekNQZkRoaDBZczNfdGVv?oc=5",
-      "publisher": "공감신문",
-      "published": "2026-12-25T22:47:15+00:00",
-      "region": "경기도",
-      "category": "disease"
-    },
-    {
       "title": "청주, 충주서 구제역 추가 확인 - KBS 뉴스",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1RWWJoRlYxV1VTMW1FUHMyeklWQlNJR082QW13WnZ3ZlBYeFNqTE5uSXVTUEhjN216XzgwTjd0OVZqeUdCUFFBa2JlVW9vTHlhRjhTbVIxTGota3M?oc=5",
       "publisher": "KBS 뉴스",
@@ -86,6 +94,14 @@
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSVNHTjA5Tjc0cmUxUlc0U3lTRFhEazJ0MkNqXzZWTm5TblNLc1d2UGVkdW4wcTF6VFBnWHNOVU83WnBUaG1oM0VPWXlZWmFRczJQNlMtMHJvdG1mQkFhUERydmY4TzJOdlNVZXN6MHlQMUpYa1BYdWRuTnlKNGZBRGxLZw?oc=5",
       "publisher": "글로벌이코노믹",
       "published": "2026-12-25T11:31:20+00:00",
+      "region": "경기도",
+      "category": "disease"
+    },
+    {
+      "title": "충북 청주·충주서 구제역 추가 확인…양성 151두 확인 - 연합뉴스 한민족센터",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9aeTAycEpPRHJ5bVlOdUVaSmNpT195NTdRd0doYU1xNjRCcVY5cWlxMEFGcXNoakxWWGhzT0lqR1g5bFFZSm5uaTcwRjNVd1o1SWNJcWFONkdaMnhoeGRkSkNaS0czUnNSLW1rYTBHRk54a3I0?oc=5",
+      "publisher": "연합뉴스 한민족센터",
+      "published": "2026-12-25T11:06:41+00:00",
       "region": "경기도",
       "category": "disease"
     },
@@ -162,11 +178,11 @@
       "category": "general"
     },
     {
-      "title": "광주시, 제9기 지역 보건의료 계획 심의…2030년까지 건강 격차 해소 추진 - 누리일보",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9JV29pcXFXRUdhMXMwNFB3VHc4Y0pMNEF6N2xuLXMycG9KRlFUTDN5NC0tcDh6TGZhNTJSejAtQjNVQ0ZRVkU3TWx4aDR5aXN1QmJhMlNHMlBvRWpn?oc=5",
-      "publisher": "누리일보",
+      "title": "광주시, 제9기 지역 보건의료 계획 심의…2030년까지 건강 격차 해소 추진 - https://www.timess.co.kr/",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB4R21MdV9leDRwemNUYUpOMm1zMDBtalJjU0pMcnZmejh3WVh2bG1EWERlY0s4T2dPb2pOa1ltNTBBcWRNWmh1UkgxWHVQQ0VnTUE1UFUxbE9JNENJNEJCWjBB?oc=5",
+      "publisher": "https://www.timess.co.kr/",
       "published": "2026-12-24T08:50:08+00:00",
-      "region": "제주특별자치도",
+      "region": "광주광역시",
       "category": "general"
     },
     {
@@ -218,14 +234,6 @@
       "category": "disease"
     },
     {
-      "title": "사각 죽용기, 소, 반투명, 650ml, 50개입, 1세트 - toss.im",
-      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE55cElKSkRBR19BVkR2NC1DZHItWVRpZ1NpNWFDSEcwTl9UTE5DSjh4NmZuNVNKcHJ4OGozZWNBSlk?oc=5",
-      "publisher": "toss.im",
-      "published": "2026-12-23T23:00:44+00:00",
-      "region": "서울특별시",
-      "category": "general"
-    },
-    {
       "title": "AI·구제역 확산 우려… 경기도, 연말연시 방역 공백 막는다 - 한돈뉴스",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBibmdqQkU5cDRBckUwdTEzb3N0U0xWMHJQbVhseDRyRlZySG0xbHoycVZzOVJOSXpVNEVESmRQd1dOcVh5eGtMQUJRLVY2N3dFQ05Da2pEeUI5UnRWS2p3VkRxcW9ZOGtU0gFsQVVfeXFMTkd0bzBvYUM5LVBVcmlMa0tKc241RXpob2haVEs2MmNON09Za21veXI0cWxMdGF1RzZCN3p4ZkRpcENxaHBoOWEyV1Z3OHlrR2FRWTluWHY3S0NsS0RZQWF2ZE1WTngyaEZNV3dB?oc=5",
       "publisher": "한돈뉴스",
@@ -246,14 +254,6 @@
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9NUUR2T1JBRDJqSkVLXzd5ZkIzdGhfYXk5RGZscG54aHlka3BYVzk1OFNXeG85YlhGSUlwbUh5ZXoxcU5kX3BmRVFTbFp6NWw2MHRRTE44Y2JGQ25kV0dER3RR?oc=5",
       "publisher": "돼지와사람",
       "published": "2026-12-23T10:40:24+00:00",
-      "region": "경기도",
-      "category": "disease"
-    },
-    {
-      "title": "경기도, AI·구제역 방역체계 재점검… 13개 시군 연휴 대응 강화 - 로이슈",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4tV2F4eklXSjNkaWtsSERRSGlLNENFWnNnYjFhUXlzR3EtSHhBY0lsREJwN0ZBNTZpX2ZFenc3c1djWEExbGJuSWxRZFdTRUFvdHU5b25kZ1dmX2tEMi1mTHlMeFhZX1BkdWZBalRGajROdW5GSDFOajhn?oc=5",
-      "publisher": "로이슈",
-      "published": "2026-12-23T09:46:15+00:00",
       "region": "경기도",
       "category": "disease"
     },
@@ -282,28 +282,12 @@
       "category": "disease"
     },
     {
-      "title": "[위클리오늘] 경기도, 연말연시 AI·구제역 방역 점검 - 위클리오늘",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5jMklTVWYwc0lHTEN6V3hTWHJwODM5Y3kxVEFGQlhONmVnXzZ0QnVXaF9oVVdLeV9QblNWRlplSEpkRWxyeVhXMlppQVRMOV85b2ZoWk82QmUxTWN2UGVoY0RhamZpcWFNRVJZd3d3?oc=5",
-      "publisher": "위클리오늘",
-      "published": "2026-12-23T07:16:34+00:00",
-      "region": "경기도",
-      "category": "disease"
-    },
-    {
       "title": "전남광주통합특별시, 강진 한우농장 구제역 발생 - 서울일보",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE54NU5RNzg0UTBoRFpIWWpRMzRCQXp4R3RFcGsxWHZDVXJwRm5rYWhfbmM5YVdhZGxnMnVvU283TFA0ckh5Um9FbVhBYWFfbC0yOFlSOEtseVgtR3pwdVdJeEtCTm16aEF4YW81OdIBb0FVX3lxTFAwUzhKS3ltNlVoak5XMk1jU1JjOEY0Y1Jqb2k3YkRyNi02NXJ5SUJ2X19RYjJvQ0VxVWZaTENMRFJJWjRRaFFMT0V5eXFuU1dzdUtZVzZLNnFpMFcwTWJLbERpQlluRVRpZUo1UV90dw?oc=5",
       "publisher": "서울일보",
       "published": "2026-12-23T06:51:19+00:00",
       "region": "서울특별시",
       "category": "disease"
-    },
-    {
-      "title": "전국한우협회 청주시지부, 이웃사랑 한우곰탕 기탁 - 서울뉴스통신",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aQkFIX01NeHJBU2VVclZDU0JpOEFqbVNWamp0aDh5ZDJvRGRFZ3pTRFZ4bDI5eXFyVEpDOVQ3ek4wRy1kZ3FucnhELVVzX1ktaXFZT0ROTHVQX1dSUUxMNDBINVZkRENPb0c2TA?oc=5",
-      "publisher": "서울뉴스통신",
-      "published": "2026-12-23T06:10:07+00:00",
-      "region": "서울특별시",
-      "category": "general"
     },
     {
       "title": "경남 저탄소 축산물 인증농장 100개소 돌파! - 누리일보",
@@ -370,26 +354,18 @@
       "category": "disease"
     },
     {
+      "title": "경기도, 고병원성 AI·구제역 방역 ‘만전’ - 스포츠서울",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1WTzRVSWw4NVZjNWtXRXdZelJDTWRsRENIWno2Wk1RVUdBcjR3eTQzZ0hqemFaQXRzV0pVRGlaX05WZHB3bkVGWnByTk93ZC0tM3BpeWp2Qk0?oc=5",
+      "publisher": "스포츠서울",
+      "published": "2026-12-23T00:27:03+00:00",
+      "region": "경기도",
+      "category": "disease"
+    },
+    {
       "title": "경기도, AI·구제역 동시 확산 우려에 '가축전염병 차단' 총력 - 보도자료 | 기사 - 더팩트",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5tM25hb1N5MnE3WjIzS3ZyOUxFam0taWpPdnlBX0g1eV9YanhYZnNNb3BaWHFMTWZKSVJDWEdKN3MxRTZhb0xJak9WaEUyT1lVWnp2eGwtMlgxVFRnZlBN?oc=5",
       "publisher": "더팩트",
       "published": "2026-12-23T00:23:34+00:00",
-      "region": "경기도",
-      "category": "disease"
-    },
-    {
-      "title": "경기도, 연말연시 AI·구제역 방역 공백 차단…13개 시군 점검 - 팔당유역신문",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBuaENWR21fZHg4RnAwX3FLVjRxd3g2VFRwR0FlQnJvNW8ybG1CZVZ4T2t4VFN6LXhOeXNPS29raGI3dHE4bG5LN3lXcjdFTXQ0MF92SE9zYnd2b2VNMnNrRncwcXpaY3Jram9B?oc=5",
-      "publisher": "팔당유역신문",
-      "published": "2026-12-23T00:07:29+00:00",
-      "region": "경기도",
-      "category": "disease"
-    },
-    {
-      "title": "구제역 발생지역 확대…충북 청주·충주 이어 경기 용인서도 확인 - 축산신문",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ORWZuYXVfanBCT3F0V3gySWg5N2w4bFdmakdSWE1VTVAxejhKbFotRzI4eF9wQ3J4bUNxTHNLUXhIazZ6N2EzMkdEUHlPaW9aZ2o2cXFLTUxUYjB0eFVrWDNMQnFnQXhy?oc=5",
-      "publisher": "축산신문",
-      "published": "2026-12-22T23:53:10+00:00",
       "region": "경기도",
       "category": "disease"
     },
@@ -450,12 +426,12 @@
       "category": "general"
     },
     {
-      "title": "충남도, 고병원성 AI·구제역 차단 방역 총력…당진 현장 점검 - 프리진경제",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ZMXlsbEhyTFRWSGE3cUQ0R1pTekFDOWJlRDBTYnY1SnItLTF0Mmtha0s4NGJURkhQODhibkdGTDd2RklOTFE1UzNTVHJrbE1qeGZIMTJsT0swTEpWN3hKcHk0NG9VLVV6Uy16MA?oc=5",
-      "publisher": "프리진경제",
-      "published": "2026-12-22T11:49:43+00:00",
-      "region": "충청남도",
-      "category": "disease"
+      "title": "동원팜스, 사료 솔루션 차별화…한우산업 키운다 - 축산신문",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fWkdXYUJQMGRyUm00TEVpcWJPdm9xdWZBbW5LWTFOVzFQem41YWVYaHU2UU9kY0drajc1c1JTVmxZQVZrU1ozVU9Kdmc5dHFTcldnVktwZTBlMFFvUUNVdkdhTWo0TmJzSXJjYlY4SXRSQTRWQ1E?oc=5",
+      "publisher": "축산신문",
+      "published": "2026-12-22T11:51:44+00:00",
+      "region": "전국",
+      "category": "general"
     },
     {
       "title": "충남도, 고병원성 조류인플루엔자·구제역 방역 추진 상황 점검 - 뉴스미터",
@@ -466,19 +442,19 @@
       "category": "disease"
     },
     {
+      "title": "충남도 고병원성 AI·구제역 차단 방역 ‘고삐’ - 누리일보",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5WMzgzdGNuR3ZnaU1vdmRSSFBGb1pla0ZJeXlxcE1GSWpHREwtb1JubWYtS3gyajdMeDExSkpvdGRHckV4V2Y1ZTBMemN2MThjQTluaTVPYVpSUlpW?oc=5",
+      "publisher": "누리일보",
+      "published": "2026-12-22T07:50:07+00:00",
+      "region": "경기도",
+      "category": "disease"
+    },
+    {
       "title": "충남도, AI·구제역 농장 유입 차단 총력…축산 방역 사각지대 줄인다 - 농수축산신문",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4yUWJwS21jRG16Sl9JWFRHSHM0SDNOSzNsLWJ2MW5jRjgyajBFUlFmN3FzdE1Mb0xKcThkTnhMTWg3VUpHSXc2ZWM4TU9JS0swclNUd0o5cjd0NjZyVnc3VWVYOUFiOFo0OXlBdg?oc=5",
       "publisher": "농수축산신문",
       "published": "2026-12-22T07:37:58+00:00",
       "region": "충청남도",
-      "category": "disease"
-    },
-    {
-      "title": "세종시, 한우 1664마리 결핵·브루셀라병 검사 ‘전 두수 음성’ - 농수축산신문",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4xcFRIT3VDajVFcGVOVmZPOFZiX3EwRHZjbkt6eTJMNnEyenU1RzB5MmdhcVB6UTNMcy1Ubk16TmhMeTVmajgxNFhYZ3BXeGRhNWFGQXdXWWxQVW9qbmlkX2tsamw1cUtZSUN5SQ?oc=5",
-      "publisher": "농수축산신문",
-      "published": "2026-12-22T07:37:23+00:00",
-      "region": "세종특별자치시",
       "category": "disease"
     },
     {
@@ -494,14 +470,6 @@
       "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1PYXNORHNtanAxa2IzOUhGSGhFVFRkamZySnMwcDEzV196cjJ1Nl9Kd2ZmQjdUbmxHUktoT3FFMlFEWnRS?oc=5",
       "publisher": "광역행정신문",
       "published": "2026-12-22T05:58:00+00:00",
-      "region": "충청남도",
-      "category": "disease"
-    },
-    {
-      "title": "고병원성 AI·구제역 차단 방역 ‘고삐’ - 메가충청뉴스",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE16ODU0X0VaV2N2UGJYVTM4N2lPQ2JxTS0zdl90T1JmZ2lfWEhqeTFFVDljWDF4TF9fODFtQm1Sd0g0cEVScFkxTFV3ZUh2dTJMQTNleUdCT042WUZPeUgxSGExelBzaHk2ZEk1OQ?oc=5",
-      "publisher": "메가충청뉴스",
-      "published": "2026-12-22T05:15:41+00:00",
       "region": "충청남도",
       "category": "disease"
     },
@@ -562,14 +530,6 @@
       "category": "general"
     },
     {
-      "title": "충북 돼지 농장 구제역 나흘째 추가 확진 없어…차단 방역 총력 - 청주노컷",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9sTW5rTlpmdG5WQXZ1SzFua2ZnUjd4N0k5aWl2VXQya214clo3UjhRREtoQTRiT016VDJwaE5OY0h3b3RjbUZKYjBZQXVyTDVV?oc=5",
-      "publisher": "청주노컷",
-      "published": "2026-12-21T09:49:20+00:00",
-      "region": "충청북도",
-      "category": "disease"
-    },
-    {
       "title": "“경남도의회 김호대 도의원, 김해축협 한우수정란센터 개소식 참석… 경남 한우산업 발전 기대” - 경남경제",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9JRTJ5VEhMajBEUkVwZmhUaW9FdnU0eFppYkpOY0l0c3VWS0dLYzJ2Q1hZOEQ3Y1A1Qncxay02WVNrZXRGR2dvQ1QxRDJOTVFMSm4yMXFWNk9NeWIzWnBLWnJVakLSAWhBVV95cUxQTlZPV1k4MHdvejEyMGd5UXFnYzNNZXJRN3J1dWFWT3Q2MUhEMmpXR3JvS2hMRnRsT19tSnVGMExrV2NPV2ppUVlvRW1vZ3JlaEJGcjh2VTN6alJ5aXhFRVM3X0xxcTlpUQ?oc=5",
       "publisher": "경남경제",
@@ -594,10 +554,10 @@
       "category": "disease"
     },
     {
-      "title": "럭키푸드 한우 1등급 등심, 200g, 1개 - toss.im",
-      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFA4bUdHdWVWMzNZdVh5NDNuR0xZSzY0M19tY2hLa1hBY19wQ3pEc0lTTnVpYUZlekptS2pRNFYzX3I?oc=5",
+      "title": "한우 등심 대패, 불고기용, 샤브샤브용, 300g, 1개 - toss.im",
+      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBNRzZnQVRNVWtHUjcxbUxLSVR2SzR5cmxSNlZVVGkwbmh3Vk0xdWVmd1ZoZFZCYWtjbW1sTFVabmk?oc=5",
       "publisher": "toss.im",
-      "published": "2026-12-21T04:15:16+00:00",
+      "published": "2026-12-21T04:18:26+00:00",
       "region": "서울특별시",
       "category": "general"
     },
@@ -650,6 +610,14 @@
       "category": "general"
     },
     {
+      "title": "용인서 구제역 확진…평택·화성 등 경기 8개 시 축산차량 멈췄다 - OBC 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE15T2tRNDZIYi0zVkZGSkhPUWRwTk50bXl4MkZjcjNIcEtkNGtqN2VUMnZ0c2tLMnBxSTc4N2FmRVZiVEh0dXRaNGVuRndscmNvVE9KQ3Fab05RcV9mZ1gxbDVkZ2V1VDE2NkE?oc=5",
+      "publisher": "OBC 뉴스",
+      "published": "2026-12-20T15:09:59+00:00",
+      "region": "경기도",
+      "category": "disease"
+    },
+    {
       "title": "실리 쁘띠 항균 TPU도마, 대+소, 크림슨레드, 2개, 1세트 - toss.im",
       "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFAzc2U1SEw5bmhyZnpDTEp0NlhNRzVJVmg1Z0F6enhYYmxsQU1rRW9PbTZWZGpqQ0o4VlIxOW5naTE?oc=5",
       "publisher": "toss.im",
@@ -682,14 +650,6 @@
       "category": "disease"
     },
     {
-      "title": "충북 구제역 추가 발생에 경남도 방역 '고삐' - 울산신문",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9lc0x2cTRRRmdQR3NWNTBzWGk3aWd2N0R2OW8yNG12cDVSQnY3b3BlUGVLeFYtbXJHaUVZMFRGOHJoS1RWTVFmdFZwTVRSdVpjZk5naUdyb0wxTHlGMHpyVUFqWVBYNUhJUnAtdFNR0gFyQVVfeXFMT3BKalpWWTlZWWFCWHJWdjktUnk1NWdKdFpPNS0ySlFiSDlCVGJURUFDdGVPSzN5MzlDTEUwSU9CLTNQV3puWmxCa0hYWFdsM21JYmJNS1VRN3FNbUtwQTBMWHVUdGdPdTNkenN5ajFiSzJB?oc=5",
-      "publisher": "울산신문",
-      "published": "2026-12-20T11:10:00+00:00",
-      "region": "울산광역시",
-      "category": "disease"
-    },
-    {
       "title": "동원 양반 한우사골시래기국, 460g, 5개 - toss.im",
       "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFA1bVBhNTYxZVJkT2UzT3pWcTEyNnB6dFMxUktjWmtwMktWbXJ5ZXMtSklOYnkxZXB1ZGczWG9nRTY?oc=5",
       "publisher": "toss.im",
@@ -714,14 +674,6 @@
       "category": "general"
     },
     {
-      "title": "충북 청주시, 충주 돼지농장서 구제역 양성축 발생 - 청주일보",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5YQjVhSXlUQVVid1ZDRV93SFVEWWVjVG9QS3IyQVNrN0xHa1JQUTRlUXlRZTJRcldEV1hwaWp1T0tjWDhLR1lfOVFhRHRrZjFfWGV2bHRMYl90MlFzM2ZBTkdjT0tFRFNYaWtB?oc=5",
-      "publisher": "청주일보",
-      "published": "2026-12-20T02:19:06+00:00",
-      "region": "충청북도",
-      "category": "disease"
-    },
-    {
       "title": "소 도축과정서 분실한 주삿바늘…AI가 찾아낸다 - 뉴시스",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBtU0c1T1FkalRSSDBlcmpXWU42bTNpbmtaX2xRRzE4aDdERDFCZE1zdkJLbDhGMmJQN1QzLTlIcndVWk1ZanpJdGNJRG1NX01lUnoweDA5SkVERzJ5aGRyetIBeEFVX3lxTFAyMDRaQVpjXzdhYVVMNl90MWdlQ1RiQ05vNmlDel80LXB5VkpwMHhxdExOUDlGMUVFVW94NXFnaGMzR1FJR2gzVzJKWjlmbkdtaV9hMDhuM003amhoMDNxcmxvQ3N2cTFfQ0tvZkp1aEtwLUlKUE8wOQ?oc=5",
       "publisher": "뉴시스",
@@ -742,14 +694,6 @@
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBzbWt6QnZlSkhaTF9ZT01NU1lmbGhBV1hYYWJpdEVaMU10QkRjaTNHczZGRFZpaFNmYlZjQTBjNGtPbzlwTXNMbkNndnUtMi1xTWFUZ2RqcUJFNUlJeFRIUHVYbzJhc21C0gFsQVVfeXFMT3RNWjB1V3otSzI2dG5vMmhzSHY3SkhSWDMxRXF4MlBzWTBwZ1NMZnAybkpGcEZBcjJVbHk5dEhIWTRPU2MyMGQ4TWJ6OTBFOWtfTEdNM0F3Yk9KbTg1VF9sanBWM19Pdi1IejZU?oc=5",
       "publisher": "글로컬타임스",
       "published": "2026-12-18T18:38:37+00:00",
-      "region": "충청북도",
-      "category": "disease"
-    },
-    {
-      "title": "충북서 3년 7개월 만에 구제역 발생…차단 방역 주력 - KBS 뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBRMXgtTUZTb1MxVkRYNExrbWlFa1ZkeTlsRWRrMm5WVi1ZSldsZHBjclI1dVBDdnJVM3JhWXBsdk9uLVljUnhiVHhPSWtsLUZScUxZM3p5ZXZhaUE?oc=5",
-      "publisher": "KBS 뉴스",
-      "published": "2026-12-18T12:40:00+00:00",
       "region": "충청북도",
       "category": "disease"
     },
@@ -794,6 +738,14 @@
       "category": "disease"
     },
     {
+      "title": "충북서 3년 7개월 만에 구제역 발생…차단 방역 주력 - KBS 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBRMXgtTUZTb1MxVkRYNExrbWlFa1ZkeTlsRWRrMm5WVi1ZSldsZHBjclI1dVBDdnJVM3JhWXBsdk9uLVljUnhiVHhPSWtsLUZScUxZM3p5ZXZhaUE?oc=5",
+      "publisher": "KBS 뉴스",
+      "published": "2026-12-18T08:00:00+00:00",
+      "region": "충청북도",
+      "category": "disease"
+    },
+    {
       "title": "경기도 구제역 충북으로 넘어왔나...청주 충주에서 돼지 구제역 확인 - 한국일보",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9mRU82OE1TX1ljTjFnUGxiRXJXblpnRlhMdDN4Rm9hZHFTNWZXT1dWdzZSZDVVN2xvcWdtTXZKQmlPN0tSaEpsRXVMcFBkbTRBZDVPTThHZkFyQTl6c2l1d0VOVGotYUR5ZEVabUhn0gFzQVVfeXFMTkJfa0ZJLWI5UjctOTRBT0N1RjhaZzFjSEN2S3VrLXVsTU9nQTViLW0xcmJnazFHRzhaS1ZSa1NQM0JJNDdNbDhLMGJEbUg2Skp5N0JMbkduOUJ6VmFhN0hJMEtDU19FWUhiQ3BlNTM3Tm9BNA?oc=5",
       "publisher": "한국일보",
@@ -823,14 +775,6 @@
       "publisher": "https://www.kotn.kr/",
       "published": "2026-12-17T20:18:59+00:00",
       "region": "세종특별자치시",
-      "category": "general"
-    },
-    {
-      "title": "‘‘외상으로 소 잡는’ 지방재정과 정치권… 합산 빚 3.65조에 시의원 월급 13.5% 인상, 시민 안전은 뒷전인가ㅣLocal Finances ‘Butchering a Cow on Credit’: Amid 3.65 Trillion Won Debt and a 13.5% Lawmaker Pay Hike, Citizen Safety Takes a Back Sea - 글로벌휴먼타임즈",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9tdlB0SDJrQ21HbFZTSDBqcVFzREFvYjFpMmxPaFJudGhrVldKTFNURi1FNkRBLUZpOW1HTXVDVjB1MHRZODhMRmJJWFZMOHpKUHJBVjdJSE50Zlo5c2gxVE8yVWZPZmJjdXJ2S2lnbi1Zdw?oc=5",
-      "publisher": "글로벌휴먼타임즈",
-      "published": "2026-12-17T08:00:00+00:00",
-      "region": "광주광역시",
       "category": "general"
     },
     {
@@ -874,6 +818,14 @@
       "category": "general"
     },
     {
+      "title": "\"겨울에만 걸을 수 있는 협곡 위 길이 8.5km 전부 열렸어요\"... 천연기념물 협곡 사이 트레킹 명소 - 아던트뉴스",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1nYzE2NE1oc3dYa0s1dkI3SjdhMHdIZUpYSlV3YWxxbU9yX2VYa3RvaG9YTlVkb2VMYl83WlJyWU03dnYxSW5XOWNrTDRCQmRHS0M3MDFab2d3dTl1eFZ5UHRSYXVxVlVWYmRTSkdsRdIBc0FVX3lxTFBSckxkdE1ramlfS0ZhUXgzcDR2YWQ5RXFTNnczWlRicWcycTZfTTB0bklpSUZ1TUozZkpSV2FINGxvajNpekF0UVh2eEpvYzFTeXZreGllOG9UOEJvRkp5dWNPa1JxR3I0VzJMT2duNW1RMjg?oc=5",
+      "publisher": "아던트뉴스",
+      "published": "2026-12-14T08:00:00+00:00",
+      "region": "강원특별자치도",
+      "category": "general"
+    },
+    {
       "title": "도 ‘한우 유전체 분석사업 성과보고회’… 현장 적용사례등 공유 - 전북중앙",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE13UmpLbkJUQ2gxM0xVVGJ2VU12eXl0UU0teUh0T1o1UlVxQ3RXM3hWS21GWG1XRlVubDlnaGI0aU93SkV3Q3hraXJWSWZSd1hnSDhkLXZQZXhRV3lkVGdQWTJnZWQ2dEU?oc=5",
       "publisher": "전북중앙",
@@ -882,20 +834,20 @@
       "category": "general"
     },
     {
+      "title": "구제역·AI·ASF 잇단 발생…경북 수의사 300여명 가축방역 의지 다졌다 - 이로운넷",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1yYW9MNU5PQWpWS3pObWNWRUprRlhiMU96MFZUYkJTMUw4al9mRXZWdDlJMlZDemQ2SE9JQ3lJaWJObEtKOC1nTVUxUVFKSUxOUVF4bll6WkdHMFVIVmV4WmJDMUFGUQ?oc=5",
+      "publisher": "이로운넷",
+      "published": "2026-12-14T04:52:30+00:00",
+      "region": "경상북도",
+      "category": "disease"
+    },
+    {
       "title": "구제역·AI·ASF 맞선 경북 수의사회, 창립 70주년 맞아 가축방역 결의 다져 - 산경일보",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBCTlgtTWllcHYyN2lFX3h1XzNycWJBcWx2V0Y5M1BZZk5ETmNQc0hiVUtYeUY0Sy1VdXVpbnBzYUMtUnBkU081eFNySUk1dTZSWnBZRWJELVVPVFloRDRhVmYyNXpjREZQaEhFeXNR?oc=5",
       "publisher": "산경일보",
       "published": "2026-12-14T01:03:07+00:00",
       "region": "경상북도",
       "category": "disease"
-    },
-    {
-      "title": "[어디라고?] 전현무와 곽튜브, 나윤권·이기찬까지 반한 충남 홍성 한우 암소 정육식당 정체는 - 뉴스버즈",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE82SE1kU0RDRHNvMVFDbm9abXdSaXJjY1U4elZLSFRhX1kyRFllQU0tNG91cmVEeERzMF9RSE5RUVZmSGl6ZEdWZUtqdWlHR3puNVNBN0VCQmYwSXhNVElJaDJEU3NFZmZfZy1Cbw?oc=5",
-      "publisher": "뉴스버즈",
-      "published": "2026-12-13T08:00:00+00:00",
-      "region": "충청남도",
-      "category": "general"
     }
   ],
   "method": "Public Google News RSS search; cattle keyword filtering. Not an official disease alert."
